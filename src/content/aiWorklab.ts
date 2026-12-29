@@ -1,6 +1,6 @@
 // Nội dung landing VABIX AI WORKLAB — theo hồ sơ "VABIX_AI_WORKLAB_Enterprise_Program_2026".
 export const aiWorklab = {
-  expertSlug: "tran-anh-vu",
+  expertSlug: "", // chưa có chuyên gia phụ trách: điền slug trong experts.ts để hiện lại khối chuyên gia
   badge: "Enterprise AI Adoption Program",
   title: "AI WORKLAB",
   tagline: "From Work to Workflow",

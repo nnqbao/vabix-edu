@@ -258,7 +258,7 @@ export const programs: TrainingProgram[] = [
     group: "management",
     tagline: "Ứng dụng AI vào công việc, quy trình và vận hành doanh nghiệp.",
     shortDescription:
-      "Chương trình 04 buổi (12 giờ) giúp đội ngũ nhận diện đúng việc, giao việc có cấu trúc cho AI, thiết kế workflow có Human Gate và chọn use case có giá trị triển khai. Huấn luyện bởi chuyên gia Trần Anh Vũ.",
+      "Chương trình 04 buổi (12 giờ) giúp đội ngũ nhận diện đúng việc, giao việc có cấu trúc cho AI, thiết kế workflow có Human Gate và chọn use case có giá trị triển khai.",
     audience: "Quản lý, khối văn phòng và nhóm nòng cốt thúc đẩy ứng dụng AI trong doanh nghiệp.",
     audienceList: ["Trưởng / phó phòng, Team Lead", "HR, Marketing, Sales, Finance, Admin, CSKH", "Nhóm nòng cốt AI adoption"],
     problem: "Doanh nghiệp đưa AI vào theo cảm tính: học nhiều công cụ nhưng không rõ việc nào nên giao cho AI, dữ liệu nào được dùng và ai chịu trách nhiệm đầu ra.",
@@ -277,7 +277,7 @@ export const programs: TrainingProgram[] = [
     relatedPrograms: ["ung-dung-ai-hieu-suat", "nhan-luc-so-ai"],
     relatedModels: ["applier"],
     seoDescription:
-      "VABIX AI WorkLab — From Work to Workflow: 04 buổi đưa AI vào công việc, quy trình và vận hành doanh nghiệp; C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot. Chuyên gia Trần Anh Vũ.",
+      "VABIX AI WorkLab — From Work to Workflow: 04 buổi đưa AI vào công việc, quy trình và vận hành doanh nghiệp; C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot.",
   },
   {
     id: "quan-tri-chien-luoc-digai",

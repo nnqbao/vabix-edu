@@ -8,8 +8,6 @@ import { experts, featuredExperts } from "../content/experts";
 const REFERENCE_ORDER = [
   "nguyen-chi-thanh",
   "nguyen-thi-thanh-thuy",
-  "tran-anh-vu",
-  "nguyen-nang-quoc-bao",
   "vu-thi-huyen",
   "nguyen-tran-doan-khoa",
   "dang-minh-nguyen",

@@ -3,7 +3,7 @@ import type { aiWorklab as vi } from "../aiWorklab";
 import type { Widen } from "./babosora";
 
 export const aiWorklab: Widen<typeof vi> = {
-  expertSlug: "tran-anh-vu",
+  expertSlug: "",
   badge: "Enterprise AI Adoption Program",
   title: "AI WORKLAB",
   tagline: "From Work to Workflow",

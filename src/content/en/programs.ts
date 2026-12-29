@@ -232,7 +232,7 @@ export const programsEn: (Partial<TrainingProgram> & { slug: string })[] = [
     slug: "ai-worklab",
     tagline: "Applying AI to work, processes and business operations.",
     shortDescription:
-      "A 4-session (12-hour) programme that helps teams identify the right work, delegate to AI in a structured way, design workflows with a Human Gate and choose use cases worth deploying. Coached by expert Trần Anh Vũ.",
+      "A 4-session (12-hour) programme that helps teams identify the right work, delegate to AI in a structured way, design workflows with a Human Gate and choose use cases worth deploying.",
     audience: "Managers, office teams and the core group driving AI adoption in the company.",
     audienceList: ["Department heads / deputies, team leads", "HR, Marketing, Sales, Finance, Admin, Customer Service", "Core AI adoption team"],
     problem:
@@ -251,7 +251,7 @@ export const programsEn: (Partial<TrainingProgram> & { slug: string })[] = [
     durationNote: "Delivered in-house over 2–4 weeks, 25–50 participants per class.",
     format: "Onsite / hybrid, workshop + worklab on real cases",
     seoDescription:
-      "VABIX AI WorkLab — From Work to Workflow: 4 sessions bringing AI into work, processes and business operations; C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot. Expert Trần Anh Vũ.",
+      "VABIX AI WorkLab — From Work to Workflow: 4 sessions bringing AI into work, processes and business operations; C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot.",
   },
   {
     slug: "quan-tri-chien-luoc-digai",

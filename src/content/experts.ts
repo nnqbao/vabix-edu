@@ -1,6 +1,6 @@
 import type { Expert } from "./types";
 
-// Order (owner, 2026-11-04): VABIX co-founders first — Nguyễn Chí Thành, Nguyễn Thị Thanh Thùy, Trần Anh Vũ —
+// Order (owner, 2026-11-04): VABIX co-founders first — Nguyễn Chí Thành, Nguyễn Thị Thanh Thùy —
 // then everyone else alphabetically by given name (Vietnamese convention).
 export const experts: Expert[] = [
   {
@@ -40,59 +40,6 @@ export const experts: Expert[] = [
     articles: [],
   },
   {
-    id: "exp-14",
-    slug: "tran-anh-vu",
-    name: "ThS. NCS. Trần Anh Vũ",
-    title: "Founder & CEO VSC GROUP\nCo-Founder & CAIO VABIX\nGiảng viên – Diễn giả – Chuyên gia AI Marketing",
-    organizationRole: "Co-Founder & CAIO VABIX",
-    expertise: [
-      "AI Marketing & Chiến lược thương hiệu",
-      "Trí tuệ nhân tạo ứng dụng trong doanh nghiệp",
-      "Chuyển đổi số & Tự động hóa vận hành",
-      "Chiến lược truyền thông & Sáng tạo nội dung",
-      "Đào tạo và phát triển năng lực AI",
-    ],
-    tags: ["AI Marketing", "AI ứng dụng"],
-    shortBio:
-      "Chuyên gia AI Marketing, chiến lược thương hiệu và ứng dụng trí tuệ nhân tạo vào quản trị doanh nghiệp; Founder & CEO VSC GROUP, Co-Founder & CAIO VABIX.",
-    fullBio: `ThS. NCS. Trần Anh Vũ là chuyên gia trong lĩnh vực AI Marketing, chiến lược thương hiệu và ứng dụng trí tuệ nhân tạo vào hoạt động quản trị doanh nghiệp. Anh hiện là Nhà sáng lập kiêm Tổng Giám đốc VSC GROUP, đồng thời giữ vai trò Đồng sáng lập và Giám đốc Trí tuệ nhân tạo (CAIO) tại VABIX.
-
-Với nền tảng liên ngành về Marketing, quản trị kinh doanh, truyền thông đa phương tiện và công nghệ, anh theo đuổi hướng tiếp cận kết hợp giữa tư duy chiến lược, năng lực sáng tạo và ứng dụng AI để giải quyết các bài toán thực tiễn của doanh nghiệp.
-
-Trong vai trò lãnh đạo và tư vấn, anh tập trung nghiên cứu, phát triển các giải pháp AI ứng dụng, hệ thống AI Agent và mô hình tự động hóa nhằm hỗ trợ doanh nghiệp tối ưu quy trình vận hành, nâng cao năng lực ra quyết định và phát triển hoạt động Marketing một cách bền vững.
-
-Song song với hoạt động doanh nghiệp, anh tham gia giảng dạy, đào tạo và chia sẻ kiến thức về Marketing, truyền thông và trí tuệ nhân tạo. Anh chú trọng chuyển hóa những khái niệm công nghệ phức tạp thành phương pháp, công cụ và năng lực thực hành phù hợp với từng đối tượng học viên và tổ chức.
-
-Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức với công nghệ và đồng hành cùng doanh nghiệp trong quá trình chuyển đổi từ tư duy quản trị truyền thống sang các mô hình vận hành có sự hỗ trợ của trí tuệ nhân tạo.`,
-    philosophy:
-      "Anh theo đuổi quan điểm rằng giá trị của AI không chỉ nằm ở khả năng tự động hóa, mà ở cách con người thiết kế, định hướng và kiểm soát công nghệ để tạo ra giá trị thực tiễn.",
-    quote: "AI hỗ trợ thực thi. Con người định hướng, quyết định và chịu trách nhiệm về giá trị được tạo ra.",
-    portrait: "/images/portraits/tran-anh-vu.webp",
-    featured: true,
-    order: 3,
-    programs: ["ai-worklab", "ung-dung-ai-hieu-suat"],
-    caseStudies: [],
-    articles: [],
-  },
-  {
-    id: "exp-15",
-    slug: "nguyen-nang-quoc-bao",
-    name: "ThS. Nguyễn Năng Quốc Bảo",
-    title: "Chuyên gia Chuyển đổi số AI Marketing",
-    organizationRole: "Chuyên gia VABIX",
-    expertise: ["Chuyển đổi số", "AI Marketing"],
-    shortBio:
-      "Chuyên gia Chuyển đổi số AI Marketing, đồng hành cùng doanh nghiệp ứng dụng AI và công nghệ số vào hoạt động marketing.",
-    fullBio:
-      "ThS. Nguyễn Năng Quốc Bảo là chuyên gia Chuyển đổi số AI Marketing trong mạng lưới chuyên gia VABIX. Anh đồng hành cùng doanh nghiệp trong việc ứng dụng trí tuệ nhân tạo và công nghệ số vào hoạt động marketing, hướng đến cách làm có hệ thống, đo lường được và phù hợp với thực tế từng doanh nghiệp.",
-    portrait: "/images/portraits/nguyen-nang-quoc-bao.webp",
-    featured: true,
-    order: 4,
-    programs: [],
-    caseStudies: [],
-    articles: [],
-  },
-  {
     id: "exp-10",
     slug: "vu-thi-huyen",
     name: "Luật sư Vũ Thị Huyền",
@@ -105,7 +52,7 @@ Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức v
       "Luật sư Vũ Thị Huyền tư vấn pháp lý và sở hữu trí tuệ trong hệ sinh thái VABIX, giúp doanh nghiệp bảo vệ tài sản tri thức và tuân thủ khi mở rộng kết nối.",
     portrait: "/images/portraits/vu-thi-huyen.webp",
     featured: true,
-    order: 5,
+    order: 3,
     programs: [],
     caseStudies: [],
     articles: [],
@@ -123,7 +70,7 @@ Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức v
       "Ông Nguyễn Trần Đoan Khoa đồng hành cùng các chương trình AI-First Enterprise của VABIX, giúp lãnh đạo và đội ngũ đưa AI vào workflow, năng suất và ra quyết định.",
     portrait: "/images/portraits/nguyen-tran-doan-khoa-v2.webp",
     featured: true,
-    order: 6,
+    order: 4,
     programs: ["bmdo"],
     caseStudies: ["vnpt-ai-first", "suspro-ai-first"],
     articles: [],
@@ -141,7 +88,7 @@ Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức v
       "Thạc sĩ Đặng Minh Nguyên chuyên về marketing và facilitation TOT. Ông hỗ trợ VABIX chuyển tri thức thành công cụ thực hành, giúp học viên tự phân tích tình huống và xây dựng giải pháp cho chính doanh nghiệp của mình.",
     portrait: "/images/portraits/dang-minh-nguyen.webp",
     featured: true,
-    order: 7,
+    order: 5,
     programs: ["klass"],
     caseStudies: ["sihub-startup-sme"],
     articles: [],
@@ -159,7 +106,7 @@ Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức v
       "Thạc sĩ Phạm Kim Phượng đồng hành cùng VABIX trong các chuyên đề tài chính doanh nghiệp và thương mại điện tử, giúp học viên chuyển số liệu thành quyết định.",
     portrait: "/images/portraits/pham-kim-phuong.webp",
     featured: true,
-    order: 8,
+    order: 6,
     programs: [],
     caseStudies: [],
     articles: [],
@@ -177,7 +124,7 @@ Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức v
       "Ông Nguyễn Văn Quyết tham gia các chương trình lan tỏa tri thức cùng SIHUB và cộng đồng khởi nghiệp, giúp founder tiếp cận công cụ quản trị thực chiến.",
     portrait: "/images/portraits/nguyen-van-quyet.webp",
     featured: true,
-    order: 9,
+    order: 7,
     programs: ["klass"],
     caseStudies: ["sihub-startup-sme"],
     articles: [],
@@ -195,7 +142,7 @@ Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức v
       "Ông Lê Anh Tú là chuyên gia tài chính, mang nhiều năm kinh nghiệm tài chính và kiểm toán tại PwC vào các chương trình VABIX. Ông giúp lãnh đạo nhìn rõ dòng tiền, cấu trúc chi phí và các chỉ số cần theo dõi khi thiết kế lại vận hành.",
     portrait: "/images/portraits/le-anh-tu.webp",
     featured: true,
-    order: 10,
+    order: 8,
     programs: ["bizcar"],
     caseStudies: [],
     articles: [],
@@ -213,7 +160,7 @@ Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức v
       "Thạc sĩ Hồ Xuân Vinh đồng hành cùng VABIX trong các chương trình quản trị nguồn nhân lực và tổ chức. Ông giúp doanh nghiệp gắn con người với hệ thống vận hành, thay vì xử lý nhân sự như một bộ phận tách rời.",
     portrait: "/images/portraits/ho-xuan-vinh.webp",
     featured: true,
-    order: 11,
+    order: 9,
     programs: ["bizcar"],
     caseStudies: ["suspro-ai-first"],
     articles: [],
@@ -231,7 +178,7 @@ Tại VABIX, anh tham gia phát triển năng lực AI, kết nối tri thức v
       "Thạc sĩ Kiều Tấn Vũ chuyên về marketing và hệ thống truyền thông. Ông tham gia các chương trình huấn luyện thương hiệu, digital marketing và chuẩn hóa thông điệp cho doanh nghiệp trong mạng lưới VABIX.",
     portrait: "/images/portraits/kieu-tan-vu.webp",
     featured: true,
-    order: 12,
+    order: 10,
     programs: ["baboso"],
     caseStudies: ["sihub-startup-sme"],
     articles: [],

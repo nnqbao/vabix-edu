@@ -39,8 +39,8 @@ export async function programMetadata(slug: string): Promise<Metadata> {
     return createMetadata({
       title: "VABIX AI WorkLab — From Work to Workflow",
       description: en
-        ? "A 4-session programme applying AI to work, processes and business operations: C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot. Coached by expert Trần Anh Vũ."
-        : "Chương trình 04 buổi ứng dụng AI vào công việc, quy trình và vận hành doanh nghiệp: C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot. Huấn luyện bởi chuyên gia Trần Anh Vũ.",
+        ? "A 4-session programme applying AI to work, processes and business operations: C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot."
+        : "Chương trình 04 buổi ứng dụng AI vào công việc, quy trình và vận hành doanh nghiệp: C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot.",
       path: `${en ? "/en" : ""}${paths.program(p.slug)}`,
     });
   }

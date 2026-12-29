@@ -102,41 +102,4 @@ export const expertsEn: (Partial<Expert> & { slug: string })[] = [
     fullBio:
       "Mr Nguyễn Văn Quyết takes part in knowledge-sharing programmes with SIHUB and the startup community, helping founders access practical management tools.",
   },
-  {
-    slug: "tran-anh-vu",
-    title: "Founder & CEO, VSC GROUP\nCo-Founder & CAIO, VABIX\nLecturer – Speaker – AI Marketing expert",
-    organizationRole: "Co-Founder & CAIO, VABIX",
-    expertise: [
-      "AI Marketing & brand strategy",
-      "Applied artificial intelligence in business",
-      "Digital transformation & operations automation",
-      "Communications strategy & content creation",
-      "AI capability training and development",
-    ],
-    tags: ["AI Marketing", "Applied AI"],
-    shortBio:
-      "An expert in AI Marketing, brand strategy and applying artificial intelligence to business management; Founder & CEO of VSC GROUP and Co-Founder & CAIO of VABIX.",
-    fullBio: `Trần Anh Vũ (MA, PhD candidate) is an expert in AI Marketing, brand strategy and the application of artificial intelligence to business management. He is the Founder and CEO of VSC GROUP and also serves as Co-Founder and Chief AI Officer (CAIO) of VABIX.
-
-With an interdisciplinary background in marketing, business management, multimedia communications and technology, he combines strategic thinking, creativity and applied AI to solve real business problems.
-
-As a leader and adviser, he focuses on researching and developing applied AI solutions, AI Agent systems and automation models that help businesses streamline operations, make better decisions and grow their marketing sustainably.
-
-Alongside his business work, he teaches, trains and shares knowledge on marketing, communications and artificial intelligence. He concentrates on turning complex technology concepts into methods, tools and practical skills that fit each group of learners and each organisation.
-
-At VABIX, he helps build AI capability, connects knowledge with technology and works with businesses as they move from traditional management thinking to operating models supported by artificial intelligence.`,
-    philosophy:
-      "He believes the value of AI lies not only in what it can automate, but in how people design, direct and control the technology to create real value.",
-    quote: "AI supports the work. People set the direction, make the decisions and take responsibility for the value created.",
-  },
-  {
-    slug: "nguyen-nang-quoc-bao",
-    title: "Digital transformation & AI Marketing expert",
-    organizationRole: "VABIX expert",
-    expertise: ["Digital transformation", "AI Marketing"],
-    shortBio:
-      "A digital transformation and AI Marketing expert who helps businesses apply AI and digital technology to their marketing.",
-    fullBio:
-      "Nguyễn Năng Quốc Bảo (MA) is a digital transformation and AI Marketing expert in the VABIX expert network. He works with businesses to apply artificial intelligence and digital technology to their marketing, with an approach that is systematic, measurable and fitted to each business's reality.",
-  },
 ];

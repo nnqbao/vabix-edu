@@ -229,31 +229,6 @@ export const programsEn: (Partial<TrainingProgram> & { slug: string })[] = [
       "SMC – Startup Master Class: VABIX's 8-day, 16-session (48-hour) innovative startup training framework. One project through 8 development stages, a project portfolio and Demo Day.",
   },
   {
-    slug: "ai-worklab",
-    tagline: "Applying AI to work, processes and business operations.",
-    shortDescription:
-      "A 4-session (12-hour) programme that helps teams identify the right work, delegate to AI in a structured way, design workflows with a Human Gate and choose use cases worth deploying.",
-    audience: "Managers, office teams and the core group driving AI adoption in the company.",
-    audienceList: ["Department heads / deputies, team leads", "HR, Marketing, Sales, Finance, Admin, Customer Service", "Core AI adoption team"],
-    problem:
-      "Companies bring in AI by gut feel: they learn many tools but are unclear which work should go to AI, which data may be used and who is accountable for the output.",
-    objectives: [
-      "Break work down and identify where AI can help",
-      "Delegate to AI using C.L.E.A.R",
-      "Design workflows with a Human Gate and KPIs",
-      "Choose priority use cases and plan a pilot",
-    ],
-    outcomes: [
-      "The team knows how to put AI on the right work, with the right data and checkpoints.",
-      "The company has a list of priority use cases to deploy next.",
-    ],
-    duration: "4 sessions × 3 hours · 12 hours",
-    durationNote: "Delivered in-house over 2–4 weeks, 25–50 participants per class.",
-    format: "Onsite / hybrid, workshop + worklab on real cases",
-    seoDescription:
-      "VABIX AI WorkLab — From Work to Workflow: 4 sessions bringing AI into work, processes and business operations; C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot.",
-  },
-  {
     slug: "quan-tri-chien-luoc-digai",
     title: "Strategic management in the DIGAI era",
     shortTitle: "DIGAI strategic management",

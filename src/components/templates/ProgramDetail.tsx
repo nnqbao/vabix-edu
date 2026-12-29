@@ -10,7 +10,6 @@ import { getLocale } from "@/i18n/server";
 import { bmdoLanding } from "@/content/bmdo";
 import { BmdoLanding } from "@/components/templates/BmdoLanding";
 import { BabosoraLanding } from "@/components/templates/BabosoraLanding";
-import { AiWorklabLanding } from "@/components/templates/AiWorklabLanding";
 import { PageHero } from "@/components/layout/PageHero";
 import { Container, SectionHeading } from "@/components/ui/Section";
 import { CTASection } from "@/components/sections/CTASection";
@@ -35,15 +34,6 @@ export async function programMetadata(slug: string): Promise<Metadata> {
   const en = locale === "en";
   const p = publishedProgram(slug, locale);
   if (!p) return {};
-  if (slug === "ai-worklab") {
-    return createMetadata({
-      title: "VABIX AI WorkLab — From Work to Workflow",
-      description: en
-        ? "A 4-session programme applying AI to work, processes and business operations: C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot."
-        : "Chương trình 04 buổi ứng dụng AI vào công việc, quy trình và vận hành doanh nghiệp: C.L.E.A.R, AI Workflow Canvas, Human Gate, use case pilot.",
-      path: `${en ? "/en" : ""}${paths.program(p.slug)}`,
-    });
-  }
   if (slug === "babosora") {
     return createMetadata({
       title: en ? "BABOSORA — Running and accelerating the revenue flow" : "BABOSORA — Vận hành và gia tốc dòng chảy doanh thu",
@@ -86,7 +76,6 @@ export async function ProgramDetail({ slug }: { slug: string }) {
   if (!p) notFound();
   if (slug === "bmdo") return <BmdoLanding />;
   if (slug === "babosora") return <BabosoraLanding />;
-  if (slug === "ai-worklab") return <AiWorklabLanding />;
   const programGroups = en ? programGroupsEn : programGroupsVi;
   const topicCategories = en ? topicCategoriesEn : topicCategoriesVi;
   const groupLabel = programGroups.find((g) => g.id === p.group)?.label;

@@ -21,6 +21,9 @@ export const iaRedirects: Redirect[] = [
   { source: "/dao-tao/ung-dung-ai-nang-cao-hieu-suat", destination: "/dao-tao/ung-dung-ai-hieu-suat", permanent: true },
   { source: "/dao-tao/nang-luc-so-ai-lanh-dao", destination: "/dao-tao/nhan-luc-so-ai", permanent: true },
   { source: "/en/dao-tao/nang-luc-so-ai-lanh-dao", destination: "/en/dao-tao/nhan-luc-so-ai", permanent: true },
+  // Khoá AI WorkLab đã ngừng.
+  { source: "/dao-tao/ai-worklab", destination: "/dao-tao", permanent: true },
+  { source: "/en/dao-tao/ai-worklab", destination: "/en/dao-tao", permanent: true },
   { source: "/sach/:slug", destination: "/tri-thuc/sach/:slug", permanent: true },
   { source: "/cam-nang/:slug", destination: "/tri-thuc/cam-nang/:slug", permanent: true },
   { source: "/goc-chia-se/:slug", destination: "/tri-thuc/:slug", permanent: true },
